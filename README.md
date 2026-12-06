@@ -44,6 +44,8 @@ go build -o evj.exe
 ## Usage & CLI Flags
 
 ### Command Structure
+> **Note:** To run `evj` without specifying its full path, your terminal must be opened inside the directory where `evj.exe` is located (e.g., `cd path\to\folder`), unless you have added that folder to your Windows **System PATH**.
+
 ```bash
 evj <input_file> -o <output_file>
 ```
