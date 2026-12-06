@@ -8,7 +8,7 @@
 
 * **Two-Pass Compilation:** Full support for forward and backward labels (`loop:`, `func:`).
 * **Supported RISC-V Instructions:**
-  * * **Arithmetic & Logic:** `add`, `sub`, `addi`, `and`, `or`, `xor`
+  * **Arithmetic & Logic:** `add`, `sub`, `addi`, `and`, `or`, `xor`
   * **Memory & Stack:** `lui`, `la`, `lbu`, `sb`, `lw`, `sw`
   * **Control Flow & Functions:** `j`, `beq`, `bne`, `blt`, `bge`, `call`, `ret`
   * **System:** `nop`, `wfi`, `ecall`, `ebreak`
