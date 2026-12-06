@@ -26,7 +26,7 @@
 
 ### Option B: Build from Source
 
-1. Make sure you have [Go](https://go.dev/dl/) (1.21+) installed.
+1. Make sure you have [Go](https://go.dev/dl/) (1.21+) and [Git](https://git-scm.com) installed.
 2. Clone the repository:
 ```bash
 git clone https://github.com/Pierogi-od-babciDev/evj-assembler
