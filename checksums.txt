@@ -1,0 +1,2 @@
+33f540d129939d544b9e935791a4ee752beb8b4d evj-windows-amd64.exe
+b9584aaa17715bb37f5d4cddb9042a1791b06d25 evj-windows-arm64.exe

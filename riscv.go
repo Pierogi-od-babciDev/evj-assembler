@@ -2,7 +2,7 @@
 //             EVJ
 //  AUTHOR: PierogiDev
 //  LICENSE: MIT License
-//  VERSION: 1.0.0
+//  VERSION: 1.1.0
 // ============================
 
 package main
